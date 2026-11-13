@@ -1,0 +1,21 @@
+{
+  "name": "librascode-backend",
+  "version": "1.0.0",
+  "description": "O **LibrasCode Back-end** é o cérebro que faz a ponte entre o professor e os alunos. Ele é responsável por receber o texto falado pelo professor e enviá-lo, em tempo real através de sockets, para todos os alunos que estão assistindo à aula.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rafaelalex16/LibrasCode-backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/rafaelalex16/LibrasCode-backend/issues"
+  },
+  "homepage": "https://github.com/rafaelalex16/LibrasCode-backend#readme"
+}

@@ -4,4 +4,5 @@ services:
     container_name: libras-websocket
     ports:
       - "8003:8003"
+    env_file: .env
     restart: unless-stopped

@@ -1,0 +1,7 @@
+.env
+venv/
+__pycache__/
+*.pyc
+.git/
+supabase/
+node_modules/
