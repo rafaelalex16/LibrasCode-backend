@@ -1,0 +1,4 @@
+# Dependencias para rodar os testes: as mesmas do servidor, para os testes pegarem versoes incompativeis
+-r requirements.txt
+pytest==8.3.4
+pytest-asyncio==0.25.0

@@ -5,4 +5,10 @@ services:
     ports:
       - "8003:8003"
     env_file: .env
+    volumes:
+      # guarda o modelo do Whisper baixado na primeira vez (cerca de 150 MB)
+      - modelos-whisper:/root/.cache/huggingface
     restart: unless-stopped
+
+volumes:
+  modelos-whisper:

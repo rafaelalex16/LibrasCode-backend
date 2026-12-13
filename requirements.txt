@@ -4,3 +4,8 @@ websockets==16.0
 python-dotenv==1.2.2
 pydantic==2.13.4
 httpx==0.28.1
+faster-whisper==1.1.1
+# o faster-whisper usa, mas o huggingface_hub novo nao instala mais sozinho
+requests==2.32.3
+# leitura do audio: a versao 19 quebra o faster-whisper 1.1.1 (testadas e boas: 15, 16 e 17)
+av==15.1.0

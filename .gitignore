@@ -7,3 +7,6 @@ __pycache__/
 *.pyc
 *.pyo
 *.pyd
+
+# Node (testes do banco)
+node_modules/
